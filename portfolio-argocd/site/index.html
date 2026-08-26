@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio de ANDRIATSARAMANANA Tsirihanitra Emmanuel - Administrateur Réseau & Systèmes. Linux, Windows Server, Cisco, sécurité réseau." />
+    <meta name="author" content="ANDRIATSARAMANANA Tsirihanitra Emmanuel" />
+    <title>ANDRIATSARAMANANA Tsirihanitra Emmanuel | Administrateur Réseau & Systèmes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- Animated network background -->
+    <canvas id="network-bg"></canvas>
+
+    <!-- ====== NAVBAR ====== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#accueil" class="logo">
+                <i class="fa-solid fa-network-wired"></i>
+                <span>Tsirihanitra<span class="accent">.Emmanuel</span></span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#apropos" class="nav-link">À propos</a>
+                <a href="#competences" class="nav-link">Compétences</a>
+                <a href="#projets" class="nav-link">Projets</a>
+                <a href="#parcours" class="nav-link">Parcours</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ====== HERO ====== -->
+        <section class="hero" id="accueil">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="hero-eyebrow"><span class="status-dot"></span> Système en ligne · Disponible</p>
+                    <h1 class="hero-name">ANDRIATSARAMANANA<br />Tsirihanitra Emmanuel</h1>
+                    <h2 class="hero-title">
+                        <span class="prompt">&gt;</span>
+                        <span id="typed-role"></span><span class="cursor-blink">_</span>
+                    </h2>
+                    <p class="hero-tagline">
+                        Concevoir, sécuriser et optimiser des infrastructures réseau et systèmes
+                        fiables. De la configuration Cisco au durcissement Linux, je transforme
+                        la complexité en architecture stable et performante.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="cv.html" class="btn btn-primary" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-arrow-down"></i> Voir mon CV
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">
+                            <i class="fa-solid fa-paper-plane"></i> Me contacter
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#contact" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <!-- Terminal card -->
+                <div class="hero-terminal">
+                    <div class="terminal-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">tsiry@core-router: ~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="t-green">tsiry@core-router</span>:<span class="t-blue">~</span>$ whoami</p>
+                        <p class="t-out">Administrateur Réseau &amp; Systèmes</p>
+                        <p><span class="t-green">tsiry@core-router</span>:<span class="t-blue">~</span>$ show ip interface brief</p>
+                        <p class="t-out">Gig0/0   10.0.0.1     up    up</p>
+                        <p class="t-out">Gig0/1   192.168.10.1 up    up</p>
+                        <p><span class="t-green">tsiry@core-router</span>:<span class="t-blue">~</span>$ systemctl status secure.service</p>
+                        <p class="t-out"><span class="t-green">●</span> secure.service – active (running)</p>
+                        <p><span class="t-green">tsiry@core-router</span>:<span class="t-blue">~</span>$ <span class="cursor-blink">_</span></p>
+                    </div>
+                </div>
+            </div>
+            <a href="#apropos" class="scroll-down" aria-label="Défiler"><i class="fa-solid fa-chevron-down"></i></a>
+        </section>
+
+        <!-- ====== À PROPOS ====== -->
+        <section class="section" id="apropos">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">01</span>
+                    <h2 class="section-title">À propos</h2>
+                    <p class="section-sub">Le profil derrière la console</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p>
+                            Passionné par les infrastructures réseau et l'administration système,
+                            je conçois et maintiens des environnements <strong>fiables, sécurisés et
+                            performants</strong>. Mon terrain de jeu : les routeurs Cisco, les serveurs
+                            <strong>Linux (Debian, Parrot OS)</strong> et <strong>Windows Server</strong>.
+                        </p>
+                        <p>
+                            J'interviens sur l'ensemble de la chaîne : segmentation réseau (VLAN),
+                            services d'infrastructure (DHCP, DNS, NAT), routage dynamique (OSPF, RIP)
+                            et <strong>sécurité réseau</strong> (firewall, IDS/IPS Suricata). Mon
+                            objectif est de garantir disponibilité, intégrité et confidentialité.
+                        </p>
+
+                        <div class="about-objectives">
+                            <h3><i class="fa-solid fa-bullseye"></i> Objectifs professionnels</h3>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Évoluer vers un poste d'<strong>Ingénieur réseau / SysAdmin</strong></li>
+                                <li><i class="fa-solid fa-check"></i> Me spécialiser en <strong>cybersécurité défensive</strong> (Blue Team)</li>
+                                <li><i class="fa-solid fa-check"></i> Obtenir les certifications <strong>CCNA</strong> et <strong>Linux LPIC</strong></li>
+                                <li><i class="fa-solid fa-check"></i> Automatiser les déploiements (Ansible, scripting)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="laptop reveal">
+                        <div class="laptop-screen">
+                            <div class="laptop-bar">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="laptop-title"><i class="fa-solid fa-gauge-high"></i> system-monitor — overview</span>
+                            </div>
+                            <div class="laptop-content">
+                                <div class="about-cards">
+                                    <div class="info-card">
+                                        <i class="fa-brands fa-linux"></i>
+                                        <h4>Systèmes</h4>
+                                        <p>Linux &amp; Windows Server, durcissement et supervision.</p>
+                                    </div>
+                                    <div class="info-card">
+                                        <i class="fa-solid fa-network-wired"></i>
+                                        <h4>Réseaux</h4>
+                                        <p>Conception, routage et segmentation d'architectures.</p>
+                                    </div>
+                                    <div class="info-card">
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                        <h4>Sécurité</h4>
+                                        <p>Firewall, IDS/IPS et analyse de trafic réseau.</p>
+                                    </div>
+                                    <div class="info-card">
+                                        <i class="fa-solid fa-terminal"></i>
+                                        <h4>Outils</h4>
+                                        <p>GNS3, Packet Tracer, Wireshark, scripting.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="laptop-base">
+                            <span class="laptop-notch"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== COMPÉTENCES ====== -->
+        <section class="section section-alt" id="competences">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">02</span>
+                    <h2 class="section-title">Compétences</h2>
+                    <p class="section-sub">Stack technique &amp; niveaux de maîtrise</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Réseaux -->
+                    <div class="skill-block reveal">
+                        <h3><i class="fa-solid fa-diagram-project"></i> Réseaux</h3>
+                        <div class="skill" data-level="90">
+                            <div class="skill-info"><span>VLAN &amp; Inter-VLAN</span><span>90%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="85">
+                            <div class="skill-info"><span>DHCP &amp; DNS</span><span>85%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="80">
+                            <div class="skill-info"><span>NAT</span><span>80%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="82">
+                            <div class="skill-info"><span>OSPF &amp; RIP</span><span>82%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Systèmes -->
+                    <div class="skill-block reveal">
+                        <h3><i class="fa-solid fa-server"></i> Systèmes</h3>
+                        <div class="skill" data-level="88">
+                            <div class="skill-info"><span>Linux (Debian)</span><span>88%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="85">
+                            <div class="skill-info"><span>Parrot OS</span><span>85%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="78">
+                            <div class="skill-info"><span>Windows Server</span><span>78%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="75">
+                            <div class="skill-info"><span>Bash Scripting</span><span>75%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Sécurité -->
+                    <div class="skill-block reveal">
+                        <h3><i class="fa-solid fa-lock"></i> Sécurité</h3>
+                        <div class="skill" data-level="83">
+                            <div class="skill-info"><span>Firewall (iptables/pfSense)</span><span>83%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="80">
+                            <div class="skill-info"><span>IDS/IPS Suricata</span><span>80%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                        <div class="skill" data-level="77">
+                            <div class="skill-info"><span>Hardening / Audit</span><span>77%</span></div>
+                            <div class="bar"><div class="bar-fill"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Outils -->
+                    <div class="skill-block reveal">
+                        <h3><i class="fa-solid fa-toolbox"></i> Outils</h3>
+                        <div class="tools-badges">
+                            <span class="badge"><i class="fa-solid fa-circle-nodes"></i> Packet Tracer</span>
+                            <span class="badge"><i class="fa-solid fa-sitemap"></i> GNS3</span>
+                            <span class="badge"><i class="fa-solid fa-magnifying-glass-chart"></i> Wireshark</span>
+                            <span class="badge"><i class="fa-brands fa-linux"></i> Parrot OS</span>
+                            <span class="badge"><i class="fa-solid fa-shield-halved"></i> Suricata</span>
+                            <span class="badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+                            <span class="badge"><i class="fa-solid fa-terminal"></i> CLI Cisco IOS</span>
+                            <span class="badge"><i class="fa-solid fa-fire"></i> pfSense</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== PROJETS ====== -->
+        <section class="section" id="projets">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">03</span>
+                    <h2 class="section-title">Projets</h2>
+                    <p class="section-sub">Travaux pratiques &amp; mises en situation</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h3>Configuration VLAN + Inter-VLAN Routing</h3>
+                        <p>
+                            Segmentation d'un réseau d'entreprise en plusieurs VLAN (RH, IT,
+                            Direction) avec routage inter-VLAN sur switch L3 et trunk 802.1Q.
+                            Isolation du trafic et application de listes d'accès.
+                        </p>
+                        <div class="tags">
+                            <span>Cisco IOS</span><span>VLAN</span><span>802.1Q</span><span>Packet Tracer</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Mise en place DHCP / DNS sous Linux</h3>
+                        <p>
+                            Déploiement d'un serveur d'infrastructure sous Debian : attribution
+                            dynamique d'adresses (isc-dhcp-server) et résolution de noms (BIND9)
+                            avec zones directes et inversées.
+                        </p>
+                        <div class="tags">
+                            <span>Debian</span><span>ISC DHCP</span><span>BIND9</span><span>DNS</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-icon"><i class="fa-solid fa-sitemap"></i></div>
+                        <h3>Simulation réseau GNS3 — OSPF &amp; NAT</h3>
+                        <p>
+                            Topologie multi-routeurs sous GNS3 avec routage dynamique OSPF
+                            multi-zones et translation d'adresses (NAT/PAT) pour l'accès Internet.
+                            Tests de convergence et de redondance.
+                        </p>
+                        <div class="tags">
+                            <span>GNS3</span><span>OSPF</span><span>NAT/PAT</span><span>Routing</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Analyse sécurité avec Suricata</h3>
+                        <p>
+                            Mise en place d'un IDS/IPS Suricata pour la détection d'intrusions :
+                            écriture de règles, analyse des alertes et corrélation avec Wireshark
+                            pour identifier les comportements malveillants.
+                        </p>
+                        <div class="tags">
+                            <span>Suricata</span><span>IDS/IPS</span><span>Wireshark</span><span>Sécurité</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== PARCOURS ====== -->
+        <section class="section section-alt" id="parcours">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">04</span>
+                    <h2 class="section-title">Expérience &amp; Formation</h2>
+                    <p class="section-sub">Mon parcours technique</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 — Aujourd'hui</span>
+                            <h3>Licence / Études en Informatique &amp; Réseaux</h3>
+                            <p class="timeline-place">Spécialité Administration Systèmes &amp; Réseaux</p>
+                            <p>Formation axée sur l'architecture réseau, l'administration système Linux/Windows et la sécurité des infrastructures.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3>Stage — Administration Réseau</h3>
+                            <p class="timeline-place">Infrastructure &amp; supervision</p>
+                            <p>Participation à la configuration d'équipements réseau, supervision et maintenance d'un parc serveur, documentation technique.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"><i class="fa-solid fa-flask"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 — 2024</span>
+                            <h3>Projets pratiques en laboratoire</h3>
+                            <p class="timeline-place">Lab personnel — GNS3 / Packet Tracer</p>
+                            <p>Conception de topologies complètes, déploiement de services réseau et tests de scénarios de sécurité offensifs et défensifs.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"><i class="fa-solid fa-certificate"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">En cours</span>
+                            <h3>Préparation certifications</h3>
+                            <p class="timeline-place">Cisco CCNA &amp; Linux LPIC-1</p>
+                            <p>Renforcement des compétences en routage/commutation et administration Linux en vue des certifications professionnelles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== CONTACT ====== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-index">05</span>
+                    <h2 class="section-title">Contact</h2>
+                    <p class="section-sub">Discutons de votre infrastructure</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Établissons la connexion</h3>
+                        <p>Vous avez un projet réseau, un poste à pourvoir ou une simple question ? Mon canal est ouvert.</p>
+                        <ul class="contact-list">
+                            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@tsiry.dev">contact@tsiry.dev</a></li>
+                            <li><i class="fa-solid fa-location-dot"></i> Antananarivo, Madagascar</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Disponible pour stage / alternance</li>
+                        </ul>
+                        <div class="contact-socials">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="social-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                        </div>
+                    </div>
+
+                    <div class="phone reveal">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <!-- Barre d'état -->
+                            <div class="phone-statusbar">
+                                <span class="sb-time">9:41</span>
+                                <span class="sb-icons">
+                                    <i class="fa-solid fa-signal"></i>
+                                    <i class="fa-solid fa-wifi"></i>
+                                    <i class="fa-solid fa-battery-three-quarters"></i>
+                                </span>
+                            </div>
+
+                            <!-- En-tête de conversation -->
+                            <div class="chat-header">
+                                <i class="fa-solid fa-chevron-left chat-back"></i>
+                                <div class="chat-avatar">AE</div>
+                                <div class="chat-peer">
+                                    <span class="chat-name">Tsirihanitra Emmanuel</span>
+                                    <span class="chat-status"><span class="status-dot"></span> en ligne</span>
+                                </div>
+                                <div class="chat-actions">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <i class="fa-solid fa-video"></i>
+                                </div>
+                            </div>
+
+                            <!-- Fil de discussion -->
+                            <div class="chat-body">
+                                <div class="chat-day">Aujourd'hui</div>
+                                <div class="bubble in">
+                                    Salut ! Merci de visiter mon portfolio.
+                                    <span class="bubble-time">9:40</span>
+                                </div>
+                                <div class="bubble in">
+                                    Un projet réseau, une offre ou une question ? Écris-moi ci-dessous.
+                                    <span class="bubble-time">9:40</span>
+                                </div>
+
+                                <!-- Formulaire intégré -->
+                                <form id="contact-form" novalidate>
+                                    <div class="chat-field">
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" id="name" name="name" placeholder="Votre nom" required />
+                                    </div>
+                                    <div class="chat-field">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <input type="email" id="email" name="email" placeholder="vous@exemple.com" required />
+                                    </div>
+                                    <div class="chat-field">
+                                        <i class="fa-solid fa-comment-dots"></i>
+                                        <textarea id="message" name="message" rows="3" placeholder="Votre message..." required></textarea>
+                                    </div>
+                                    <p class="form-feedback" id="form-feedback"></p>
+                                </form>
+                            </div>
+
+                            <!-- Barre d'envoi -->
+                            <div class="chat-inputbar">
+                                <span class="chat-plus"><i class="fa-solid fa-plus"></i></span>
+                                <span class="chat-placeholder">Appuyer sur envoyer pour transmettre</span>
+                                <button type="submit" form="contact-form" class="chat-send" aria-label="Envoyer">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p><i class="fa-solid fa-network-wired"></i> ANDRIATSARAMANANA Tsirihanitra Emmanuel — Administrateur Réseau &amp; Systèmes</p>
+            <p class="footer-copy">© <span id="year"></span> · Conçu avec rigueur technique.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

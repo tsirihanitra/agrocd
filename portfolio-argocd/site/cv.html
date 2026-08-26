@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — ANDRIATSARAMANANA Tsirihanitra Emmanuel | Administrateur Réseau & Systèmes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <style>
+        :root{
+            --ink:#0e1422; --dim:#475569; --line:#e2e8f0;
+            --cyan:#0891b2; --blue:#1d4ed8; --bg:#f8fafc;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;padding:32px 16px;}
+        .cv{max-width:840px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 20px 50px -25px rgba(0,0,0,.25);}
+        .cv-head{background:linear-gradient(135deg,#0e1422,#1d4ed8);color:#fff;padding:38px 44px;}
+        .cv-head h1{font-size:2.1rem;font-weight:800;}
+        .cv-head .role{font-family:'JetBrains Mono',monospace;color:#67e8f9;margin-top:4px;font-size:1.05rem;}
+        .cv-head .contact{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.9rem;color:#cbd5e1;}
+        .cv-body{padding:36px 44px;}
+        .block{margin-bottom:30px;}
+        .block h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--cyan);border-bottom:2px solid var(--line);padding-bottom:8px;margin-bottom:16px;}
+        .item{margin-bottom:16px;}
+        .item .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;}
+        .item h3{font-size:1rem;}
+        .item .date{font-family:'JetBrains Mono',monospace;font-size:.82rem;color:var(--blue);}
+        .item .place{color:var(--dim);font-weight:600;font-size:.9rem;}
+        .item p{color:var(--dim);font-size:.92rem;margin-top:4px;}
+        .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;}
+        .grid ul{list-style:none;}
+        .grid li{padding:5px 0;font-size:.92rem;color:var(--dim);position:relative;padding-left:18px;}
+        .grid li::before{content:'▸';color:var(--cyan);position:absolute;left:0;}
+        .tags{display:flex;flex-wrap:wrap;gap:7px;}
+        .tags span{font-family:'JetBrains Mono',monospace;font-size:.78rem;background:#ecfeff;border:1px solid #a5f3fc;color:#0e7490;padding:4px 11px;border-radius:6px;}
+        .actions{max-width:840px;margin:0 auto 18px;display:flex;gap:12px;justify-content:flex-end;}
+        .btn{font-family:'Inter';font-size:.9rem;font-weight:600;padding:10px 18px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
+        .btn.primary{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#fff;border-color:transparent;}
+        @media print{
+            body{background:#fff;padding:0;}
+            .actions{display:none;}
+            .cv{border:none;box-shadow:none;border-radius:0;}
+        }
+        @media(max-width:560px){.cv-head,.cv-body{padding:26px 22px;}.grid{grid-template-columns:1fr;}}
+    </style>
+</head>
+<body>
+    <div class="actions">
+        <a href="index.html" class="btn">&larr; Retour au portfolio</a>
+        <button class="btn primary" onclick="window.print()">Imprimer / PDF</button>
+    </div>
+
+    <div class="cv">
+        <header class="cv-head">
+            <h1>ANDRIATSARAMANANA Tsirihanitra Emmanuel</h1>
+            <div class="role">Administrateur Réseau &amp; Systèmes</div>
+            <div class="contact">
+                <span>contact@tsiry.dev</span>
+                <span>Antananarivo, Madagascar</span>
+                <span>github.com/tsiry</span>
+                <span>linkedin.com/in/tsiry</span>
+            </div>
+        </header>
+
+        <div class="cv-body">
+            <section class="block">
+                <h2>Profil</h2>
+                <p style="color:var(--dim)">
+                    Administrateur réseau et système orienté infrastructure et sécurité. Maîtrise
+                    des environnements Linux (Debian, Parrot OS) et Windows Server, du routage/commutation
+                    Cisco et des services réseau (DHCP, DNS, NAT, VLAN, OSPF). Sensible à la sécurité
+                    défensive (firewall, IDS/IPS Suricata). À la recherche d'un stage / alternance.
+                </p>
+            </section>
+
+            <section class="block">
+                <h2>Compétences techniques</h2>
+                <div class="grid">
+                    <ul>
+                        <li>Réseaux : VLAN, Inter-VLAN, 802.1Q</li>
+                        <li>Routage : OSPF, RIP, NAT/PAT</li>
+                        <li>Services : DHCP, DNS (BIND9)</li>
+                        <li>Cisco IOS — configuration CLI</li>
+                    </ul>
+                    <ul>
+                        <li>Systèmes : Linux (Debian, Parrot), Windows Server</li>
+                        <li>Sécurité : Firewall, Suricata (IDS/IPS)</li>
+                        <li>Outils : GNS3, Packet Tracer, Wireshark</li>
+                        <li>Scripting Bash, Git</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="block">
+                <h2>Projets pratiques</h2>
+                <div class="item">
+                    <div class="top"><h3>Configuration VLAN + Inter-VLAN Routing</h3></div>
+                    <p>Segmentation réseau d'entreprise, trunk 802.1Q, routage L3 et listes d'accès.</p>
+                </div>
+                <div class="item">
+                    <div class="top"><h3>Serveur DHCP / DNS sous Linux</h3></div>
+                    <p>Déploiement isc-dhcp-server et BIND9 (zones directes/inversées) sous Debian.</p>
+                </div>
+                <div class="item">
+                    <div class="top"><h3>Simulation réseau GNS3 — OSPF &amp; NAT</h3></div>
+                    <p>Topologie multi-routeurs, OSPF multi-zones, NAT/PAT et tests de convergence.</p>
+                </div>
+                <div class="item">
+                    <div class="top"><h3>Analyse sécurité avec Suricata</h3></div>
+                    <p>Mise en place IDS/IPS, écriture de règles et corrélation d'alertes avec Wireshark.</p>
+                </div>
+            </section>
+
+            <section class="block">
+                <h2>Formation &amp; Expérience</h2>
+                <div class="item">
+                    <div class="top">
+                        <h3>Études en Informatique &amp; Réseaux</h3>
+                        <span class="date">2023 — Aujourd'hui</span>
+                    </div>
+                    <p class="place">Spécialité Administration Systèmes &amp; Réseaux</p>
+                </div>
+                <div class="item">
+                    <div class="top">
+                        <h3>Stage — Administration Réseau</h3>
+                        <span class="date">2024</span>
+                    </div>
+                    <p class="place">Infrastructure &amp; supervision</p>
+                    <p>Configuration d'équipements, supervision de parc serveur, documentation technique.</p>
+                </div>
+                <div class="item">
+                    <div class="top">
+                        <h3>Préparation certifications CCNA &amp; LPIC-1</h3>
+                        <span class="date">En cours</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="block">
+                <h2>Technologies</h2>
+                <div class="tags">
+                    <span>Cisco IOS</span><span>Linux</span><span>Windows Server</span><span>GNS3</span>
+                    <span>Packet Tracer</span><span>Wireshark</span><span>Suricata</span><span>pfSense</span>
+                    <span>BIND9</span><span>OSPF</span><span>VLAN</span><span>Bash</span><span>Git</span>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
