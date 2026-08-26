@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: portfolio
-          image: ghcr.io/REMPLACER_PAR_VOTRE_COMPTE/portfolio:latest
+          image: ghcr.io/tsirihanitra/portfolio:latest
           imagePullPolicy: Always
           ports:
             - name: http
