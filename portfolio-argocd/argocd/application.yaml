@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://github.com/tsirihanitra/agrocd.git
     targetRevision: main
-    path: k8s
+    path: path: portfolio-argocd/k8s
     directory:
       recurse: false
   destination:
